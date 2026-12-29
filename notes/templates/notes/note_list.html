@@ -1,0 +1,17 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <title>NoteNow — My Notes</title>
+    </head>
+    <body>
+        <h1>My Notes</h1>
+        <ul>
+            {% for note in notes %}
+            <li>{{ note.title }} — {{ note.date_created }}</li>
+            {% empty %}
+            <li>No notes yet.</li>
+            {% endfor %}
+        </ul>
+    </body>
+</html>
