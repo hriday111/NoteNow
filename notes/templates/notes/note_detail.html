@@ -1,0 +1,16 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <title>{{ note.title }} — NoteNow</title>
+    </head>
+    <body>
+        <h1>{{ note.title }}</h1>
+        <p>{{ note.body }}</p>
+        <p>Category: {{ note.category.name }}</p>
+        <p>Tags: {{ note.tags.all|join:", "|default:"None" }}</p>
+        <p>Created: {{ note.date_created }}</p>
+        <p>Modified: {{ note.date_modified }}</p>
+        <p><a href="{% url 'note_list' %}">Back to notes</a></p>
+    </body>
+</html>
